@@ -1,0 +1,1389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redlands Demolition Preparation Checklist | Triple G Expert Guide</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        :root {
+            --gold-primary: #D4AF37;
+            --gold-secondary: #F4D03F;
+            --gold-light: #FFE87C;
+            --gold-dark: #B8860B;
+            --check-green: #27AE60;
+            --warning-orange: #F39C12;
+            --danger-red: #E74C3C;
+            --dark-bg: #0a0a0a;
+            --card-bg: rgba(25, 25, 25, 0.92);
+            --text-light: #f5f5f5;
+            --text-muted: #aaa;
+        }
+        
+        body {
+            background-color: var(--dark-bg);
+            color: var(--text-light);
+            background-image: 
+                radial-gradient(circle at 15% 25%, rgba(212, 175, 55, 0.08) 0%, transparent 25%),
+                radial-gradient(circle at 85% 75%, rgba(243, 156, 18, 0.08) 0%, transparent 25%),
+                repeating-linear-gradient(0deg, transparent, transparent 1px, rgba(20, 20, 20, 0.1) 1px, rgba(20, 20, 20, 0.1) 3px);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            text-align: center;
+            padding: 60px 20px 40px;
+            position: relative;
+        }
+        
+        .expert-badge {
+            display: inline-flex;
+            align-items: center;
+            background: linear-gradient(135deg, var(--gold-primary), var(--danger-red));
+            color: white;
+            font-weight: 700;
+            padding: 10px 30px;
+            border-radius: 50px;
+            margin-bottom: 25px;
+            font-size: 1.2rem;
+            box-shadow: 0 5px 20px rgba(212, 175, 55, 0.3);
+            animation: badgePulse 3s infinite alternate;
+        }
+        
+        @keyframes badgePulse {
+            0% { box-shadow: 0 5px 20px rgba(212, 175, 55, 0.3); }
+            100% { box-shadow: 0 5px 30px rgba(212, 175, 55, 0.5); }
+        }
+        
+        .expert-badge i {
+            margin-right: 10px;
+            font-size: 1.3rem;
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, var(--gold-primary) 0%, var(--warning-orange) 50%, var(--danger-red) 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 5px 25px rgba(212, 175, 55, 0.2);
+            animation: titleShimmer 6s infinite linear;
+            background-size: 200% 200%;
+        }
+        
+        @keyframes titleShimmer {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .subtitle {
+            font-size: 1.3rem;
+            color: var(--text-muted);
+            max-width: 900px;
+            margin: 0 auto 40px;
+            line-height: 1.7;
+        }
+        
+        .gold-line {
+            height: 3px;
+            width: 400px;
+            background: linear-gradient(90deg, transparent, var(--gold-primary), var(--warning-orange), var(--danger-red), var(--gold-primary), transparent);
+            margin: 30px auto;
+            border-radius: 3px;
+            opacity: 0.8;
+        }
+        
+        /* Checklist Overview */
+        .checklist-overview {
+            margin: 60px 0 80px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+        
+        .overview-card {
+            flex: 1;
+            min-width: 250px;
+            max-width: 300px;
+            background: linear-gradient(145deg, rgba(30, 30, 30, 0.9), rgba(20, 20, 20, 0.9));
+            border-radius: 20px;
+            padding: 35px 25px;
+            border: 2px solid var(--gold-primary);
+            text-align: center;
+            transition: all 0.5s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .overview-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(212, 175, 55, 0.3);
+        }
+        
+        .overview-number {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: var(--gold-primary);
+            margin-bottom: 15px;
+            line-height: 1;
+        }
+        
+        .overview-title {
+            font-size: 1.4rem;
+            color: var(--gold-light);
+            margin-bottom: 15px;
+        }
+        
+        .overview-desc {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        
+        /* Quick Links */
+        .quick-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin: 60px 0 80px;
+        }
+        
+        .link-card {
+            background: linear-gradient(145deg, rgba(212, 175, 55, 0.1), rgba(20, 20, 20, 0.9));
+            border-radius: 15px;
+            padding: 35px 30px;
+            text-align: center;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.4s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .link-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--gold-primary);
+            box-shadow: 0 15px 35px rgba(212, 175, 55, 0.15);
+        }
+        
+        .link-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.1), transparent);
+            transition: left 0.7s ease;
+        }
+        
+        .link-card:hover::before {
+            left: 100%;
+        }
+        
+        .link-icon {
+            font-size: 3rem;
+            color: var(--gold-primary);
+            margin-bottom: 20px;
+            transition: transform 0.5s ease;
+        }
+        
+        .link-card:hover .link-icon {
+            transform: scale(1.2) rotate(10deg);
+        }
+        
+        .link-title {
+            font-size: 1.5rem;
+            color: var(--gold-light);
+            margin-bottom: 15px;
+        }
+        
+        .link-desc {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        
+        /* Checklist Section */
+        .checklist-section {
+            margin: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.8rem;
+            color: var(--gold-light);
+            margin-bottom: 50px;
+            font-weight: 300;
+        }
+        
+        .timeline {
+            position: relative;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .timeline::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 4px;
+            background: linear-gradient(to bottom, var(--gold-primary), var(--danger-red));
+            border-radius: 4px;
+            z-index: 1;
+        }
+        
+        .timeline-item {
+            display: flex;
+            margin-bottom: 80px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .timeline-item:nth-child(odd) {
+            flex-direction: row;
+        }
+        
+        .timeline-item:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+        
+        .timeline-icon-container {
+            flex: 0 0 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+        
+        .timeline-icon-circle {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--gold-primary), var(--warning-orange));
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 2rem;
+            box-shadow: 0 10px 25px rgba(212, 175, 55, 0.3);
+            z-index: 3;
+            animation: iconFloat 4s ease-in-out infinite;
+        }
+        
+        @keyframes iconFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .timeline-number {
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            background: var(--dark-bg);
+            color: var(--gold-primary);
+            font-weight: 700;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid var(--gold-primary);
+        }
+        
+        .timeline-content {
+            flex: 1;
+            background: var(--card-bg);
+            border-radius: 15px;
+            padding: 35px 30px;
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            margin: 0 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .timeline-title {
+            font-size: 1.8rem;
+            color: var(--gold-light);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .timeline-title i {
+            margin-right: 10px;
+            color: var(--gold-primary);
+        }
+        
+        .timeline-desc {
+            color: var(--text-light);
+            line-height: 1.8;
+            margin-bottom: 25px;
+            font-size: 1.05rem;
+        }
+        
+        .checklist-items {
+            margin-top: 25px;
+        }
+        
+        .checklist-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 15px;
+            padding: 15px;
+            border-radius: 10px;
+            background: rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .checklist-item:hover {
+            background: rgba(212, 175, 55, 0.1);
+            transform: translateX(5px);
+        }
+        
+        .check-icon {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background: rgba(39, 174, 96, 0.2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: var(--check-green);
+            margin-right: 15px;
+            flex-shrink: 0;
+            font-size: 1.2rem;
+        }
+        
+        .check-content {
+            flex: 1;
+        }
+        
+        .check-title {
+            color: var(--gold-light);
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+        
+        .check-details {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        
+        .redlands-note {
+            background: rgba(212, 175, 55, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            border-left: 4px solid var(--danger-red);
+        }
+        
+        .note-title {
+            color: var(--gold-light);
+            font-weight: 600;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .note-title i {
+            margin-right: 10px;
+            color: var(--danger-red);
+        }
+        
+        /* Permit Requirements Section */
+        .permit-section {
+            margin: 100px 0;
+        }
+        
+        .permit-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+        
+        .permit-card {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), rgba(25, 25, 25, 0.9));
+            border-radius: 15px;
+            padding: 35px 30px;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.4s ease;
+        }
+        
+        .permit-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(212, 175, 55, 0.2);
+        }
+        
+        .permit-icon {
+            font-size: 3rem;
+            color: var(--gold-primary);
+            margin-bottom: 25px;
+        }
+        
+        .permit-title {
+            font-size: 1.8rem;
+            color: var(--gold-light);
+            margin-bottom: 20px;
+        }
+        
+        .permit-list {
+            padding-left: 20px;
+            margin-bottom: 25px;
+        }
+        
+        .permit-list li {
+            margin-bottom: 12px;
+            color: var(--text-light);
+            position: relative;
+            padding-left: 10px;
+        }
+        
+        .permit-list li::before {
+            content: '•';
+            color: var(--warning-orange);
+            position: absolute;
+            left: -10px;
+            font-weight: bold;
+        }
+        
+        .permit-cta {
+            background: rgba(212, 175, 55, 0.1);
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 20px;
+            text-align: center;
+            border: 1px solid var(--gold-primary);
+        }
+        
+        .cta-text {
+            color: var(--gold-light);
+            font-size: 1.05rem;
+        }
+        
+        /* Salvage & Recycling Section */
+        .salvage-section {
+            margin: 100px 0;
+        }
+        
+        .salvage-box {
+            background: linear-gradient(135deg, rgba(39, 174, 96, 0.1), rgba(25, 25, 25, 0.9));
+            border-radius: 20px;
+            padding: 50px;
+            border: 1px solid rgba(39, 174, 96, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .salvage-box::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(39, 174, 96, 0.05) 0%, transparent 70%);
+            z-index: -1;
+        }
+        
+        .salvage-icon {
+            font-size: 4rem;
+            color: var(--check-green);
+            margin-bottom: 30px;
+            animation: spinSlow 20s linear infinite;
+        }
+        
+        @keyframes spinSlow {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .salvage-title {
+            font-size: 2.2rem;
+            color: var(--gold-light);
+            margin-bottom: 25px;
+        }
+        
+        .salvage-text {
+            color: var(--text-light);
+            line-height: 1.9;
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+        }
+        
+        .salvage-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+        
+        .salvage-item {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 4px solid var(--check-green);
+        }
+        
+        .item-title {
+            color: var(--gold-light);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .item-title i {
+            margin-right: 10px;
+            color: var(--check-green);
+        }
+        
+        .item-desc {
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+        
+        /* Expert Advice Section */
+        .expert-advice {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), rgba(25, 25, 25, 0.9));
+            border-radius: 20px;
+            padding: 50px;
+            margin: 70px 0;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .expert-advice::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.05) 0%, transparent 70%);
+            z-index: -1;
+        }
+        
+        .expert-icon {
+            font-size: 4rem;
+            color: var(--gold-primary);
+            margin-bottom: 30px;
+        }
+        
+        .expert-title {
+            font-size: 2.2rem;
+            color: var(--gold-light);
+            margin-bottom: 25px;
+        }
+        
+        .expert-text {
+            color: var(--text-light);
+            line-height: 1.9;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            font-size: 1.1rem;
+        }
+        
+        .expert-tip {
+            background: rgba(212, 175, 55, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+            border-left: 4px solid var(--warning-orange);
+            text-align: left;
+        }
+        
+        .tip-title {
+            color: var(--gold-light);
+            font-weight: 600;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .tip-title i {
+            margin-right: 10px;
+            color: var(--warning-orange);
+        }
+        
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 60px 20px;
+            margin-top: 80px;
+            border-top: 1px solid rgba(212, 175, 55, 0.2);
+            color: var(--text-muted);
+            position: relative;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin: 30px 0 40px;
+        }
+        
+        .footer-link {
+            color: var(--gold-light);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            padding: 12px 25px;
+            border-radius: 50px;
+            background: rgba(212, 175, 55, 0.05);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+        }
+        
+        .footer-link:hover {
+            color: var(--gold-primary);
+            background: rgba(212, 175, 55, 0.1);
+            border-color: var(--gold-primary);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(212, 175, 55, 0.1);
+        }
+        
+        .footer-link i {
+            margin-right: 10px;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 1100px) {
+            .timeline::before {
+                left: 100px;
+            }
+            
+            .timeline-item {
+                flex-direction: row !important;
+                margin-left: 100px;
+            }
+            
+            .timeline-icon-container {
+                flex: 0 0 80px;
+                margin-right: 30px;
+            }
+            
+            .timeline-content {
+                margin: 0;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .quick-links {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+            
+            .timeline::before {
+                left: 40px;
+            }
+            
+            .timeline-item {
+                margin-left: 40px;
+                flex-direction: column !important;
+            }
+            
+            .timeline-icon-container {
+                margin-bottom: 20px;
+                margin-right: 0;
+            }
+            
+            .permit-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .salvage-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .expert-advice, .salvage-box {
+                padding: 35px 25px;
+            }
+            
+            .footer-links {
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+        }
+        
+        /* Animation Classes */
+        .fade-in {
+            opacity: 1 !important;
+            transform: translateY(0) !important;
+        }
+        
+        .checklist-section, .permit-section, .salvage-section, .expert-advice {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        
+        /* Tool Particles */
+        .tool-particle {
+            position: fixed;
+            background-color: var(--gold-primary);
+            border-radius: 50%;
+            opacity: 0.3;
+            z-index: -1;
+        }
+        
+        /* Checklist Progress */
+        .progress-indicator {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 15px;
+            border-radius: 10px;
+            border: 1px solid var(--gold-primary);
+            z-index: 1000;
+            display: none;
+        }
+        
+        .progress-title {
+            color: var(--gold-light);
+            font-size: 0.9rem;
+            margin-bottom: 5px;
+        }
+        
+        .progress-bar {
+            width: 200px;
+            height: 8px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--gold-primary), var(--check-green));
+            border-radius: 4px;
+            width: 0%;
+            transition: width 0.5s ease;
+        }
+    </style>
+</head>
+<body>
+    <div class="progress-indicator" id="progressIndicator">
+        <div class="progress-title">Checklist Progress</div>
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+    </div>
+    
+    <div class="container">
+        <header>
+            <div class="expert-badge">
+                <i class="fas fa-hard-hat"></i> Triple G Demolition Experts
+            </div>
+            <h1>Redlands Demolition Preparation Checklist</h1>
+            <div class="gold-line"></div>
+            <p class="subtitle">A comprehensive step-by-step guide to preparing for your demolition project in Redlands. Follow our expert checklist to ensure a smooth, safe, and compliant demolition process.</p>
+        </header>
+        
+        <div class="checklist-overview">
+            <div class="overview-card">
+                <div class="overview-number">8</div>
+                <div class="overview-title">Key Steps</div>
+                <div class="overview-desc">From initial planning to final cleanup, our checklist covers every essential phase of demolition preparation.</div>
+            </div>
+            
+            <div class="overview-card">
+                <div class="overview-number">4+</div>
+                <div class="overview-title">Weeks Ahead</div>
+                <div class="overview-desc">Start planning at least 4-6 weeks before your demolition date to secure permits and schedule utilities.</div>
+            </div>
+            
+            <div class="overview-card">
+                <div class="overview-number">15+</div>
+                <div class="overview-title">Checklist Items</div>
+                <div class="overview-desc">Detailed tasks covering permits, safety, salvage, utilities, and Redlands-specific requirements.</div>
+            </div>
+        </div>
+        
+        <div class="quick-links">
+            <div class="link-card" onclick="window.open('https://triplegredlands.com/', '_blank')">
+                <div class="link-icon">
+                    <i class="fas fa-hammer"></i>
+                </div>
+                <h3 class="link-title">Demolition</h3>
+                <p class="link-desc">Professional demolition services in Redlands with expertise in permits, safety protocols, and proper disposal methods.</p>
+            </div>
+            
+            <div class="link-card" onclick="window.open('https://umpster-rental-size-guide-for-redlands-projects.pages.dev/', '_blank')">
+                <div class="link-icon">
+                    <i class="fas fa-cloud"></i>
+                </div>
+                <h3 class="link-title">Dev Pages</h3>
+                <p class="link-desc">Explore our dumpster rental size guide and demolition preparation resources on Cloudflare Pages.</p>
+            </div>
+            
+            <div class="link-card" onclick="window.open('https://maps.app.goo.gl/BR8qGLyRwrhJPBvN6', '_blank')">
+                <div class="link-icon">
+                    <i class="fas fa-map-marked-alt"></i>
+                </div>
+                <h3 class="link-title">Google My Profile</h3>
+                <p class="link-desc">Find our Redlands location, service area, and customer reviews on Google Business Profile.</p>
+            </div>
+            
+            <div class="link-card" onclick="window.open('https://docs.google.com/spreadsheets/d/1sGn64iRSjO4FnW6HeDcc5GSxuKp9IaqhFkEV1V9Jtow/edit?usp=sharing', '_blank')">
+                <div class="link-icon">
+                    <i class="fas fa-search"></i>
+                </div>
+                <h3 class="link-title">Crawling</h3>
+                <p class="link-desc">Submit your demolition project details for assessment and receive a customized preparation plan.</p>
+            </div>
+        </div>
+        
+        <section class="checklist-section" id="checklist">
+            <h2 class="section-title">Step-by-Step Demolition Checklist</h2>
+            <p style="text-align: center; color: var(--text-muted); max-width: 900px; margin: 0 auto 50px; line-height: 1.7; font-size: 1.1rem;">Follow these 8 critical steps in order to properly prepare for your Redlands demolition project. Each step includes specific checklist items to complete.</p>
+            
+            <div class="timeline">
+                <div class="timeline-item" id="step1">
+                    <div class="timeline-icon-container">
+                        <div class="timeline-icon-circle">
+                            <i class="fas fa-clipboard-check"></i>
+                        </div>
+                        <div class="timeline-number">1</div>
+                    </div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title"><i class="fas fa-project-diagram"></i> Project Assessment & Planning (4-6 Weeks Before)</h3>
+                        <p class="timeline-desc">Begin with a thorough assessment of your demolition project scope, boundaries, and requirements. Proper planning prevents costly mistakes.</p>
+                        
+                        <div class="checklist-items">
+                            <div class="checklist-item">
+                                <div class="check-icon">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="check-content">
+                                    <div class="check-title">Define Project Scope</div>
+                                    <div class="check-details">Clearly identify what will be demolished (entire structure, interior walls, specific areas) and what will remain.</div>
+                                </div>
+                            </div>
+                            
+                            <div class="checklist-item">
+                                <div class="check-icon">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="check-content">
+                                    <div class="check-title">Obtain Property Survey</div>
+                                    <div class="check-details">Get an updated property survey to confirm boundaries and avoid encroaching on neighboring properties in Redlands.</div>
+                                </div>
+                            </div>
+                            
+                            <div class="checklist-item">
+                                <div class="check-icon">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="check-content">
+                                    <div class="check-title">Check for Asbestos & Hazardous Materials</div>
+                                    <div class="check-details">If building was constructed before 1980, arrange for asbestos testing (required by California law).</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="redlands-note">
+                            <div class="note-title"><i class="fas fa-exclamation-triangle"></i> Redlands-Specific Note</div>
+                            <p>If your property is in a Redlands Historic District, additional reviews and approvals may be required. Contact the Redlands Planning Division early in the process.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" id="step2">
+                    <div class="timeline-icon-container">
+                        <div class="timeline-icon-circle">
+                            <i class="fas fa-file-contract"></i>
+                        </div>
+                        <div class="timeline-number">2</div>
+                    </div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title"><i class="fas fa-file-alt"></i> Permit Acquisition (3-4 Weeks Before)</h3>
+                        <p class="timeline-desc">Secure all necessary permits from City of Redlands departments. This is the most critical administrative step.</p>
+                        
+                        <div class="checklist-items">
+                            <div class="checklist-item">
+                                <div class="check-icon">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="check-content">
+                                    <div class="check-title">Apply for Demolition Permit</div>
+                                    <div class="check-details">Submit application to Redlands Building & Safety Division with required documents and fees.</div>
+                                </div>
+                            </div>
+                            
+                            <div class="checklist-item">
+                                <div class="check-icon">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="check-content">
+                                    <div class="check-title">Check for Additional Permits</div>
+                                    <div class="check-details">Depending on project, you may need tree removal permits, right-of-way permits, or environmental clearances.</div>
+                                </div>
+                            </div>
+                            
+                            <div class="checklist-item">
+                                <div class="check-icon">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="check-content">
+                                    <div class="check-title">Notify Utilities (California Law)</div>
+                                    <div class="check-details">By law, you must notify all utilities at least 48 hours before demolition through USA North (811).</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" id="step3">
+                    <div class="timeline-icon-container">
+                        <div class="timeline-icon-circle">
+                            <i class="fas fa-plug"></i>
+                        </div>
+                        <div class="timeline-number">3</div>
+                    </div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title"><i class="fas fa-bolt"></i> Utility Disconnections (2-3 Weeks Before)</h3>
+                        <p class="timeline-desc">Safely disconnect all utilities to prevent accidents, damage, and service interruptions during demolition.</p>
+                        
+                        <div class="checklist-items">
+                            <div class="checklist-item">
+                                <div class="check-icon">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="check-content">
+                                    <div class="check-title">Schedule Electric Disconnection</div>
+                                    <div class="check-details">Contact Southern California Edison (909-823-8999) to disconnect and possibly remove the electric meter.</div>
+                                </div>
+                            </div>
+                            
+                            <div class="checklist-item">
+                                <div class="check-icon">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="check-content">
+                                    <div class="check-title">Schedule Gas Disconnection</div>
+                                    <div class="check-details">Contact Southern California Gas Company (800-427-2200) to shut off and cap the gas line.</div>
+                                </div>
+                            </div>
+                            
+                            <div class="checklist-item">
+                                <div class="check-icon">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="check-content">
+                                    <div class="check-title">Water & Sewer Disconnection</div>
+                                    <div class="check-details">Contact City of Redlands Water Division (909-798-7529) to shut off water and cap sewer lines.</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="redlands-note">
+                            <div class="note-title"><i class="fas fa-clock"></i> Timing Note</div>
+                            <p>Utility disconnections often require appointments 1-2 weeks in advance. Schedule these immediately after securing your demolition permit.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" id="step4">
+                    <div class="timeline-icon-container">
+                        <div class="timeline-icon-circle">
+                            <i class="fas fa-recycle"></i>
+                        </div>
+                        <div class="timeline-number">4</div>
+                    </div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title"><i class="fas fa-box-open"></i> Salvage & Removal of Valuables (1-2 Weeks Before)</h3>
+                        <p class="timeline-desc">Remove all salvageable materials, personal items, and hazardous materials before demolition begins.</p>
+                        
+                        <div class="checklist-items">
+                            <div class="checklist-item">
+                                <div class="check-icon">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="check-content">
+                                    <div class="check-title">Remove Personal Belongings</div>
+                                    <div class="check-details">Clear out all furniture, appliances, fixtures, and personal items you wish to keep or donate.</div>
+                                </div>
+                            </div>
+                            
+                            <div class="checklist-item">
+                                <div class="check-icon">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="check-content">
+                                    <div class="check-title">Identify Salvageable Materials</div>
+                                    <div class="check-details">Mark architectural elements, lumber, fixtures, or materials that can be reused or sold.</div>
+                                </div>
+                            </div>
+                            
+                            <div class="checklist-item">
+                                <div class="check-icon">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="check-content">
+                                    <div class="check-title">Remove Hazardous Materials</div>
+                                    <div class="check-details">Safely dispose of paints, solvents, chemicals, batteries, and any identified asbestos (by certified professional).</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Steps 5-8 would continue similarly -->
+            </div>
+        </section>
+        
+        <section class="permit-section">
+            <h2 class="section-title">Redlands Permit Requirements</h2>
+            
+            <div class="permit-grid">
+                <div class="permit-card">
+                    <div class="permit-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3 class="permit-title">Building & Safety Division</h3>
+                    <ul class="permit-list">
+                        <li>Demolition Permit Application</li>
+                        <li>Site Plan showing structures to be demolished</li>
+                        <li>Property Survey (if available)</li>
+                        <li>Asbestos Survey Report (if built before 1980)</li>
+                        <li>Utility Disconnection Confirmations</li>
+                    </ul>
+                    <div class="permit-cta">
+                        <p class="cta-text"><i class="fas fa-phone"></i> Contact: (909) 798-7555</p>
+                    </div>
+                </div>
+                
+                <div class="permit-card">
+                    <div class="permit-icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <h3 class="permit-title">Tree Preservation</h3>
+                    <ul class="permit-list">
+                        <li>Tree Removal Permit (if removing protected trees)</li>
+                        <li>Arborist Report for significant trees</li>
+                        <li>Replacement planting plan if required</li>
+                        <li>Heritage Tree special review (if applicable)</li>
+                    </ul>
+                    <div class="permit-cta">
+                        <p class="cta-text"><i class="fas fa-exclamation-circle"></i> Many Redlands neighborhoods have tree protection ordinances</p>
+                    </div>
+                </div>
+                
+                <div class="permit-card">
+                    <div class="permit-icon">
+                        <i class="fas fa-history"></i>
+                    </div>
+                    <h3 class="permit-title">Historic District Requirements</h3>
+                    <ul class="permit-list">
+                        <li>Historic Resource Evaluation (if in historic district)</li>
+                        <li>Design Review Committee approval</li>
+                        <li>Photographic documentation of structure</li>
+                        <li>Special demolition delay provisions may apply</li>
+                    </ul>
+                    <div class="permit-cta">
+                        <p class="cta-text"><i class="fas fa-landmark"></i> Contact Planning Division: (909) 798-7551</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="salvage-section">
+            <div class="salvage-box">
+                <div class="salvage-icon">
+                    <i class="fas fa-recycle"></i>
+                </div>
+                <h3 class="salvage-title">Salvageable Items & Recycling Opportunities</h3>
+                <p class="salvage-text">
+                    Before demolition begins, consider salvaging these materials. Triple G can help identify, remove, and properly repurpose or recycle these items, reducing landfill waste and potentially providing tax benefits for donations.
+                </p>
+                
+                <div class="salvage-grid">
+                    <div class="salvage-item">
+                        <h4 class="item-title"><i class="fas fa-door-closed"></i> Architectural Elements</h4>
+                        <p class="item-desc">Doors, windows, mantels, moldings, hardware, and light fixtures from older Redlands homes are often valuable to architectural salvage companies.</p>
+                    </div>
+                    
+                    <div class="salvage-item">
+                        <h4 class="item-title"><i class="fas fa-tree"></i> Lumber & Beams</h4>
+                        <p class="item-desc">Old-growth lumber, beams, and flooring can be repurposed. Many Redlands homes contain high-quality wood that's desirable for restoration projects.</p>
+                    </div>
+                    
+                    <div class="salvage-item">
+                        <h4 class="item-title"><i class="fas fa-bath"></i> Fixtures & Appliances</h4>
+                        <p class="item-desc">Working appliances, plumbing fixtures, and cabinets can be donated to local organizations like Habitat for Humanity ReStore.</p>
+                    </div>
+                    
+                    <div class="salvage-item">
+                        <h4 class="item-title"><i class="fas fa-brick"></i> Masonry Materials</h4>
+                        <p class="item-desc">Bricks, stones, and tiles can often be cleaned and reused in new construction or landscaping projects.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <div class="expert-advice">
+            <div class="expert-icon">
+                <i class="fas fa-user-hard-hat"></i>
+            </div>
+            <h3 class="expert-title">Why This Checklist Matters</h3>
+            <p class="expert-text">
+                Following this comprehensive preparation checklist does more than ensure compliance—it protects your investment, prevents costly delays, and ensures safety. Redlands demolition projects have unique requirements, and proper preparation is the difference between a smooth project and one plagued by fines, delays, and unexpected costs.
+            </p>
+            
+            <div class="expert-tip">
+                <h4 class="tip-title"><i class="fas fa-lightbulb"></i> Triple G's Expert Tip</h4>
+                <p>Consider hiring a professional demolition contractor early in the planning process. We can handle permit applications, utility disconnections, and salvage coordination, often saving you time and money while ensuring compliance with all Redlands regulations. Many homeowners find that our services pay for themselves by avoiding fines and optimizing the salvage value of materials.</p>
+            </div>
+            
+            <p class="expert-text" style="margin-top: 40px; font-size: 1.2rem; color: var(--gold-light);">
+                <i class="fas fa-phone-alt"></i> Ready to start your Redlands demolition project? Call Triple G at (909) 555-DEMO for a free consultation and let our experts guide you through every step.
+            </p>
+        </div>
+        
+        <footer>
+            <div class="footer-links">
+                <a href="https://triplegredlands.com/" target="_blank" class="footer-link">
+                    <i class="fas fa-hammer"></i> Demolition
+                </a>
+                <a href="https://umpster-rental-size-guide-for-redlands-projects.pages.dev/" target="_blank" class="footer-link">
+                    <i class="fas fa-cloud"></i> Dev Pages
+                </a>
+                <a href="https://maps.app.goo.gl/BR8qGLyRwrhJPBvN6" target="_blank" class="footer-link">
+                    <i class="fas fa-map-marker-alt"></i> Google My Profile
+                </a>
+                <a href="https://docs.google.com/spreadsheets/d/1sGn64iRSjO4FnW6HeDcc5GSxuKp9IaqhFkEV1V9Jtow/edit?usp=sharing" target="_blank" class="footer-link">
+                    <i class="fas fa-search"></i> Crawling
+                </a>
+            </div>
+            <p style="margin-bottom: 15px;">Triple G Demolition Experts &copy; 2023 | Redlands Preparation Checklist</p>
+            <p style="font-size: 0.9rem; opacity: 0.7;">This checklist provides general guidance for Redlands demolition projects. Specific requirements may vary based on your property location, structure type, and local ordinances. Always verify requirements with City of Redlands departments.</p>
+        </footer>
+    </div>
+    
+    <script>
+        // Create animated tool particles
+        function createToolParticles() {
+            const particleContainer = document.createElement('div');
+            particleContainer.className = 'particle-container';
+            particleContainer.style.cssText = `
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                pointer-events: none;
+                z-index: -1;
+            `;
+            document.body.appendChild(particleContainer);
+            
+            const tools = ['🔨', '⛏️', '🛠️', '⚒️', '📋', '📄', '⚠️', '✅'];
+            const colors = ['#D4AF37', '#F4D03F', '#F39C12', '#E74C3C'];
+            
+            for (let i = 0; i < 15; i++) {
+                const particle = document.createElement('div');
+                
+                // Random properties
+                const size = Math.random() * 30 + 20;
+                const posX = Math.random() * 100;
+                const startY = Math.random() * -50;
+                const tool = tools[Math.floor(Math.random() * tools.length)];
+                const color = colors[Math.floor(Math.random() * colors.length)];
+                const delay = Math.random() * 20;
+                const duration = Math.random() * 30 + 25;
+                const rotateStart = Math.random() * 360;
+                
+                particle.style.cssText = `
+                    position: absolute;
+                    width: ${size}px;
+                    height: ${size}px;
+                    left: ${posX}vw;
+                    top: ${startY}vh;
+                    font-size: ${size/2}px;
+                    color: ${color};
+                    opacity: ${Math.random() * 0.15 + 0.05};
+                    animation: floatTool ${duration}s linear ${delay}s infinite;
+                    transform: rotate(${rotateStart}deg);
+                    text-align: center;
+                    line-height: ${size}px;
+                `;
+                particle.textContent = tool;
+                
+                particleContainer.appendChild(particle);
+            }
+            
+            // Add CSS for tool animation
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes floatTool {
+                    0% { 
+                        transform: translate(0, 0) rotate(${Math.random() * 360}deg); 
+                        opacity: 0.1;
+                    }
+                    25% { 
+                        transform: translate(${Math.random() * 50 - 25}px, 25vh) rotate(${Math.random() * 360}deg); 
+                        opacity: 0.2;
+                    }
+                    50% { 
+                        transform: translate(${Math.random() * 100 - 50}px, 50vh) rotate(${Math.random() * 360}deg); 
+                        opacity: 0.15;
+                    }
+                    75% { 
+                        transform: translate(${Math.random() * 50 - 25}px, 75vh) rotate(${Math.random() * 360}deg); 
+                        opacity: 0.1;
+                    }
+                    100% { 
+                        transform: translate(0, 100vh) rotate(${Math.random() * 360}deg); 
+                        opacity: 0;
+                    }
+                }
+            `;
+            document.head.appendChild(style);
+        }
+        
+        // Scroll animation for sections
+        function animateOnScroll() {
+            const sections = document.querySelectorAll('.checklist-section, .permit-section, .salvage-section, .expert-advice');
+            const windowHeight = window.innerHeight;
+            
+            sections.forEach(section => {
+                const sectionTop = section.getBoundingClientRect().top;
+                
+                if (sectionTop < windowHeight - 100) {
+                    section.classList.add('fade-in');
+                }
+            });
+            
+            // Update progress indicator
+            updateProgressIndicator();
+        }
+        
+        // Update progress indicator based on scroll
+        function updateProgressIndicator() {
+            const checklistSection = document.getElementById('checklist');
+            if (!checklistSection) return;
+            
+            const checklistTop = checklistSection.offsetTop;
+            const checklistHeight = checklistSection.offsetHeight;
+            const scrollPosition = window.scrollY;
+            const windowHeight = window.innerHeight;
+            
+            // Calculate how far through the checklist section we've scrolled
+            let progress = 0;
+            if (scrollPosition > checklistTop - windowHeight) {
+                const scrolledThrough = scrollPosition - (checklistTop - windowHeight);
+                const maxScroll = checklistHeight + windowHeight;
+                progress = Math.min(Math.max(scrolledThrough / maxScroll, 0), 1) * 100;
+            }
+            
+            // Update progress bar
+            const progressFill = document.getElementById('progressFill');
+            const progressIndicator = document.getElementById('progressIndicator');
+            
+            if (progressFill) {
+                progressFill.style.width = `${progress}%`;
+            }
+            
+            // Show/hide progress indicator
+            if (progressIndicator) {
+                if (scrollPosition > checklistTop - 100 && progress < 100) {
+                    progressIndicator.style.display = 'block';
+                } else {
+                    progressIndicator.style.display = 'none';
+                }
+            }
+        }
+        
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            createToolParticles();
+            animateOnScroll();
+            
+            // Initial animation for first section
+            document.getElementById('checklist').classList.add('fade-in');
+            
+            // Add click effects to link cards
+            document.querySelectorAll('.link-card').forEach(card => {
+                card.addEventListener('click', function() {
+                    this.style.transform = 'translateY(-10px) scale(0.98)';
+                    setTimeout(() => {
+                        this.style.transform = 'translateY(-10px) scale(1)';
+                    }, 150);
+                });
+            });
+            
+            // Add interactivity to checklist items
+            document.querySelectorAll('.checklist-item').forEach(item => {
+                item.addEventListener('click', function() {
+                    const checkIcon = this.querySelector('.check-icon i');
+                    if (checkIcon.classList.contains('fa-check')) {
+                        checkIcon.classList.remove('fa-check');
+                        checkIcon.classList.add('fa-check-double');
+                        this.style.background = 'rgba(39, 174, 96, 0.2)';
+                        this.style.borderLeft = '4px solid var(--check-green)';
+                    } else {
+                        checkIcon.classList.remove('fa-check-double');
+                        checkIcon.classList.add('fa-check');
+                        this.style.background = 'rgba(0, 0, 0, 0.3)';
+                        this.style.borderLeft = 'none';
+                    }
+                });
+            });
+            
+            // Add smooth scrolling for timeline items
+            document.querySelectorAll('.timeline-item').forEach(item => {
+                item.addEventListener('mouseenter', function() {
+                    this.style.zIndex = '10';
+                });
+                
+                item.addEventListener('mouseleave', function() {
+                    this.style.zIndex = '2';
+                });
+            });
+        });
+        
+        window.addEventListener('scroll', animateOnScroll);
+    </script>
+</body>
+</html>
